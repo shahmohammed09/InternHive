@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InternHive | Where Talent Meets Opportunity</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+.gradient{
+background:linear-gradient(135deg,#2563eb,#7c3aed,#06b6d4);
+background-size:300% 300%;
+animation:gradient 8s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.glass{
+backdrop-filter:blur(18px);
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.15);
+}
+
+.float{
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+50%{transform:translateY(-18px);}
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+transition:.4s;
+}
+
+.blob{
+position:absolute;
+border-radius:50%;
+filter:blur(90px);
+opacity:.35;
+animation:move 10s infinite alternate;
+}
+
+@keyframes move{
+100%{
+transform:translate(100px,-60px);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="blob bg-blue-500 w-72 h-72 top-10 left-10"></div>
+<div class="blob bg-purple-600 w-96 h-96 bottom-10 right-10"></div>
+
+<section class="min-h-screen flex items-center justify-center px-6">
+
+<div class="max-w-6xl grid md:grid-cols-2 gap-10 items-center">
+
+<div data-aos="fade-right">
+
+<h1 class="text-6xl font-extrabold mb-5">
+
+<span class="gradient bg-clip-text text-transparent">
+
+InternHive
+
+</span>
+
+</h1>
+
+<p class="text-2xl text-gray-300 mb-8">
+
+Where Talent Meets Opportunity.
+
+</p>
+
+<p class="text-gray-400 leading-8 mb-8">
+
+InternHive connects students with internships, freelance projects and industry collaborations while helping companies discover the next generation of skilled talent.
+
+</p>
+
+<button class="gradient px-8 py-4 rounded-full font-bold shadow-2xl hover:scale-105 duration-300">
+
+Launching Soon 🚀
+
+</button>
+
+</div>
+
+<div class="glass rounded-3xl p-10 float shadow-2xl" data-aos="zoom-in">
+
+<h2 class="text-3xl font-bold mb-8">
+
+Why InternHive?
+
+</h2>
+
+<div class="space-y-5">
+
+<div>🎓 Verified Internship Opportunities</div>
+
+<div>🤝 Company Collaboration</div>
+
+<div>💼 Freelance Projects</div>
+
+<div>📈 Career Growth</div>
+
+<div>🚀 AI Powered Matching</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="py-28 px-8">
+
+<h2 class="text-5xl text-center font-bold mb-16" data-aos="fade-up">
+
+Our Features
+
+</h2>
+
+<div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+
+<div class="glass rounded-3xl p-8 card" data-aos="fade-up">
+
+<h3 class="text-2xl font-bold mb-4">
+
+Student Hub
+
+</h3>
+
+<p class="text-gray-300">
+
+Build your profile, showcase your skills and apply to top internships.
+
+</p>
+
+</div>
+
+<div class="glass rounded-3xl p-8 card" data-aos="fade-up" data-aos-delay="200">
+
+<h3 class="text-2xl font-bold mb-4">
+
+Smart Matching
+
+</h3>
+
+<p class="text-gray-300">
+
+AI recommends the best opportunities based on your interests and skills.
+
+</p>
+
+</div>
+
+<div class="glass rounded-3xl p-8 card" data-aos="fade-up" data-aos-delay="400">
+
+<h3 class="text-2xl font-bold mb-4">
+
+For Companies
+
+</h3>
+
+<p class="text-gray-300">
+
+Find talented students for internships, freelance work and innovative projects.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="py-24">
+
+<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 text-center">
+
+<div data-aos="zoom-in">
+
+<h2 class="text-5xl font-bold gradient bg-clip-text text-transparent">
+
+10K+
+
+</h2>
+
+<p class="mt-4 text-gray-400">
+
+Students
+
+</p>
+
+</div>
+
+<div data-aos="zoom-in" data-aos-delay="200">
+
+<h2 class="text-5xl font-bold gradient bg-clip-text text-transparent">
+
+500+
+
+</h2>
+
+<p class="mt-4 text-gray-400">
+
+Companies
+
+</p>
+
+</div>
+
+<div data-aos="zoom-in" data-aos-delay="400">
+
+<h2 class="text-5xl font-bold gradient bg-clip-text text-transparent">
+
+2K+
+
+</h2>
+
+<p class="mt-4 text-gray-400">
+
+Internships
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="py-10 text-center border-t border-gray-700">
+
+<h2 class="text-3xl font-bold mb-3">
+
+InternHive
+
+</h2>
+
+<p class="text-gray-400">
+
+Bridging Education & Industry
+
+</p>
+
+<p class="mt-6 text-gray-500">
+
+© 2026 InternHive. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+duration:1200,
+once:true
+});
+
+</script>
+
+</body>
+</html>
